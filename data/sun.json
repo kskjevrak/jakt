@@ -1,16 +1,11 @@
 {
- "hentet": "2026-12-01T02:23:13Z",
+ "hentet": "2026-12-02T02:49:42Z",
  "kilde": "MET Norge Sunrise 3.0",
  "punkt": {
   "lat": 58.788,
   "lon": 7.7
  },
  "dager": {
-  "2026-12-01": {
-   "soloppgang": "2026-12-01T08:54+01:00",
-   "solnedgang": "2026-12-01T15:41+01:00",
-   "solhoyde_middag": 9.37
-  },
   "2026-12-02": {
    "soloppgang": "2026-12-02T08:56+01:00",
    "solnedgang": "2026-12-02T15:40+01:00",
@@ -55,6 +50,11 @@
    "soloppgang": "2026-12-10T09:09+01:00",
    "solnedgang": "2026-12-10T15:34+01:00",
    "solhoyde_middag": 8.28
+  },
+  "2026-12-11": {
+   "soloppgang": "2026-12-11T09:10+01:00",
+   "solnedgang": "2026-12-11T15:33+01:00",
+   "solhoyde_middag": 8.19
   }
  }
 }
